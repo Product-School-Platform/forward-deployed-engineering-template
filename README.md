@@ -14,7 +14,7 @@ The case lives in `marlow/`. Your work lives in the numbered folders. If a file 
 |---|---|---|
 | 1 | Choose the Right Client and Pitch the Plan | `01-fit/fit-test.md`, `01-fit/pitch.md` |
 | 2 | Discover and Decompose a Workflow | `02-workflow/decomposition.md` |
-| 3 | Write the Boundary Compliance Will Sign | `03-access/access-boundary.md` |
+| 3 | Design a System for the Client’s Environment | `03-access/access-boundary.md` |
 | 4 | Build AI That Runs on Their Data | `04-build/proof-of-concept.md` |
 | 5 | Drive Adoption with a Staged Rollout | `05-rollout/rollout-ladder.md` |
 | 6 | Write a Handover Pack the Owner Can Run | `06-handover/handover.md`, then `final-presentation.html` |

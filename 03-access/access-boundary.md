@@ -1,6 +1,6 @@
 # Access boundary
 
-> Module 3 · Write the boundary compliance will sign
+> Module 3 · Design a System for the Client’s Environment
 > Written for the cut in `02-workflow/decomposition.md`. No sixth tool.
 
 Replace every blank. Commit this file with the message `Write the access boundary.`
