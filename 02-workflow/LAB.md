@@ -14,7 +14,7 @@ Lab 2, decompose the workflow and agree success:
 
 4. Ask them to mark every step on the map: delete if removing it changes nothing, human if it is expensive to undo or needs someone else's decision or sign-off, automate if neither, meaning an AI system could do it. A mark of "draft the whole memo" is not a cut.
 5. Ask them to tick, for each step they marked automate, the questions it scores high on: how often it happens, what it costs today, how easily it is fixed, whether they can read the data, and who would use the result. Then ask which step they would build first.
-6. The learner agrees success with Elena using `personas/elena.md`, saying "Module 2 success agreement". You do not play Elena, and you do not give her Harbor's files. About five minutes.
+6. The learner agrees success with Elena in a new chat, so she does not know Priya's file, using `personas/elena.md`, saying "Module 2 success agreement". You do not play Elena, and you do not give her Harbor's files. About five minutes.
 7. After the interview, have them paste the prompt from the Lab Guide so Claude Code writes the agreement from the conversation, with the six parts: inputs, output, what counts as correct, the golden set and who labels it, the data request (which past files, who pulls them, and by when), and what passing unlocks. Ask them to check it against what Elena said. If the golden set is invented files, or labelled by the learner instead of Elena, or overlaps with what they build with, ask them to fix it. Do not build any tests.
 8. Write their answers into `02-workflow/decomposition.md` only after they have stated them. They commit with the message `Decompose the Harbor workflow.`
 
