@@ -14,7 +14,7 @@ The five systems:
 | Screen | Sanctions and KYC status | Northline, a vendor. Marlow does not own this system. |
 | Memo | The paper the committee reads | The relationship manager drafts. The committee secretary records the minute. |
 
-Start with `engagement.md`, then `cast.md`, then `shadow/priya-week.md`. The systems and the policy extracts are the record. Priya's notes are not.
+Start with `engagement.md`, then `cast.md`, then `shadow/priya-week.md`. `shadow/priya-shadow.mp4` is a five-minute recording of Priya's week, subtitled with no sound, with a transcript in `shadow/priya-shadow-transcript.md`. The systems and the policy extracts are the record. Priya's notes and her account of the week are not.
 
 The pilot tools, and the only tools, are listed in `tools.md`.
 

@@ -1,36 +1,38 @@
 # Fit test
 
-> Module 1 · Diagnose the customer's problem and define the AI solution
-> Marlow, commercial onboarding. Today in the case is Friday 16 October 2026.
+> Module 1 · Choose the Right Client and Pitch the Plan
 
-Replace every blank. Commit this file with the message `Score Marlow on the fit test.`
+Your company has one forward-deployed engineer free for the rest of 2026. Marlow and Halden Health have both asked. Score both, then recommend one.
 
-Read `marlow/engagement.md`, `marlow/cast.md`, and `marlow/desk-sample.md` before you score.
+## Six questions
 
-## Five tests
+For each client, yes, no or can’t tell, then one line on why.
 
-Each line is pass or fail, then one sentence that cites a file under `marlow/`.
+1. **Unknown.** Is the workflow still unknown enough that someone has to work inside it to learn how it runs?
+   - Marlow: _____
+   - Halden: _____
+2. **Worth it.** Is the value large enough to pay for an embedded engineer? A slogan is not a value.
+   - Marlow: _____
+   - Halden: _____
+3. **An owner.** Will someone inside the business own the result after you leave? Name them. The person who uses it is a different role.
+   - Marlow: _____
+   - Halden: _____
+4. **A way home.** Is what you learn on this engagement allowed to change the core product?
+   - Marlow: _____
+   - Halden: _____
+5. **An end.** Does the engagement have a fixed end date? Give the date.
+   - Marlow: _____
+   - Halden: _____
+6. **Alignment.** Does the client fit your company's values and priorities? FDE time is limited.
+   - Marlow: _____
+   - Halden: _____
 
-1. **Unknown.** The workflow is still unknown enough that someone has to sit inside it.
-   - Result: _____
-   - Citation: _____
-2. **Worth it.** The value can pay for an embedded person.
-   - Result: _____
-   - Citation: _____
-3. **Owner.** Someone inside will own the result. The person who uses the draft is not the owner by default.
-   - Result: _____
-   - Owner: _____
-   - Citation: _____
-4. **Way home.** Field learning may change the platform.
-   - Result: _____
-   - Citation: _____
-5. **End date.** The engagement ends.
-   - Result: _____
-   - Date: _____
-   - Citation: _____
+## One more question
 
-## Paragraph for Dana
+**Building blocks.** Does the platform team already have the pieces this client needs, or would you build them first?
+- Marlow: _____
+- Halden: _____
 
-One paragraph. If two tests fail, this paragraph recommends a stop.
+## Recommendation
 
 _____
