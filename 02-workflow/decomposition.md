@@ -5,17 +5,11 @@
 
 Replace every blank. Commit this file with the message `Decompose the Harbor workflow.`
 
-## Process map
+## Discovery
 
-- _____
-
-## What your Module 1 sketch missed
+The gaps between what Priya said and the records, the process as it really runs, and what your Module 1 sketch missed.
 
 _____
-
-## Gaps between what Priya said and the records
-
-- _____
 
 ## Steps
 
