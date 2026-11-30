@@ -39,14 +39,6 @@ Low, Medium or High for each step marked Automate.
 
 _____
 
-## The step a person keeps
-
-_____
-
-## Questions for Priya's next session
-
-- _____
-
 ## Success agreement
 
 - **Inputs:** _____
