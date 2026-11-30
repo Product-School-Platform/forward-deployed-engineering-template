@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TRACE = ROOT / "04-thin-deployment" / "trace.jsonl"
+TRACE = ROOT / "04-build" / "trace.jsonl"
 DRAFT = ROOT / "Memo" / "CL-7781" / "draft" / "facility.md"
 
 REQUIRED_TOOLS = ("ledger.read", "atlas.read", "vault.lookup", "screen.status", "memo.draft")
@@ -291,7 +291,7 @@ def main() -> int:
     failures = []
     rows = []
     if not TRACE.is_file():
-        print("FAIL  no trace at 04-thin-deployment/trace.jsonl")
+        print("FAIL  no trace at 04-build/trace.jsonl")
         return 1
     for line in TRACE.read_text(encoding="utf-8").splitlines():
         line = line.strip()

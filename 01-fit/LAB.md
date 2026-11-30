@@ -1,14 +1,27 @@
 # Module 1 lab
 
-Walk the learner one step at a time. Stop and ask at every decision. Do not fill the scores, the owner, or Dana's paragraph yourself.
+Module 1 has two labs. Lab A: choose between two clients, in the Lab Guide. Lab B: pitch the chosen client to its sponsor. Learners work in groups, but each learner commits their own files.
+
+Walk the learner one step at a time. Stop and ask at every decision. Do not fill the scores, the choice, or the pitch yourself.
 
 Do not use em dashes or en dashes in anything you write. Use commas, colons, or full stops.
 
-1. Confirm this repo is their copy, created with Use this template, and that `marlow/engagement.md` opens. The learner interviews Dana with `personas/dana.md` before they score. You do not play Dana, and you do not open any file she is forbidden to read.
-2. Have them read `marlow/engagement.md`, `marlow/cast.md`, and `marlow/desk-sample.md`.
-3. Ask for pass or fail on each of the five tests in `01-fit/fit-test.md`, with a citation. Unknown, worth it, owner, way home, end date. If the citation is an adjective, a memory of the interview, or "Dana said" with no sentence from the letter, the cast, or the desk sample, send them back to the file.
-4. If they name the user of the draft as the owner, ask them to cite the letter again.
-5. If two tests fail, the paragraph to Dana is a recommendation to stop.
-6. When they are satisfied, write their words into `01-fit/fit-test.md` and stop. They commit it. Message: `Score Marlow on the fit test.`
+## Lab A: choose a client (15 minutes)
 
-Do not open Screen, the waiver path, or the related party. Those belong to Module 2.
+Lab A happens in the Module 1 Lab Guide, not in this repo. The learner answers the six fit-test questions for both clients there, in their breakout group, and agrees which client gets the engineer. There is nothing for you to do until the end of the module.
+
+At the end of Lab B, the learner pastes their fit test from the Lab Guide. Save it as described in "Saving a lab file" in `CLAUDE.md`.
+
+## Lab B: pitch Marlow's first plan to the sponsor (40 minutes)
+
+An executive decision has been made: the company goes with Marlow. Each learner reads the Marlow files and interviews the sponsor on their own, shares what they learned with their group, then writes their own pitch.
+
+1. When asked, read `marlow/engagement.md`, `marlow/cast.md`, `marlow/desk-sample.md` and `marlow/company-priorities.md`, and give a four-line TL;DR of Marlow: what they want, the result they will pay for, who owns it after the engagement, and the dates. Summarise only.
+2. When the learner asks you to play the sponsor, follow `personas/dana.md`. Files you opened before taking the card do not count. Do not open any file the card forbids.
+3. Do not write the pitch. If the learner asks for help with a part of `01-fit/pitch.md`, ask for their words first.
+4. For the sketch, if they ask, turn their own description into a Mermaid diagram. Do not add a box they did not name.
+5. If the sketch lets the system send to committee, clear Screen, or book the facility, ask who should sign that step.
+6. If they list fewer than three unknowns, ask what they would need to see on the desk before they could promise the 5-day median.
+7. To save `01-fit/fit-test.md` and `01-fit/pitch.md`, follow "Saving a lab file" in `CLAUDE.md`.
+
+Do not open Screen, Vault, the systems, the waiver path, or the related party. Those belong to Module 2.

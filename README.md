@@ -1,64 +1,34 @@
-## About this template
-
-Product School's Forward Deployed Engineering certification is for engineers who already ship code. It teaches the half of the job coding doesn't cover: finding the real problem, getting past security, and getting a team to rely on what you built.
-
-Six numbered folders each hold a deliverable template and a `LAB.md` prompt you paste into your coding agent. You work them against a fictional case with simulated systems.
-
-[Forward Deployed Engineering certification](https://productschool.com/courses/forward-deployed-engineering-certification?utm_source=github&utm_medium=readme&utm_campaign=fde-template)
-
 # Marlow dossier
 
-> My final project for Product School's **Forward Deployed Engineering Certification**. One engagement, six files, a readout to a peer playing the sponsor, then a practical on a case issued in the room.
+> My final project for Product School's **Forward Deployed Engineering Certification**. One engagement at Marlow, one file per module, then a final presentation.
 
-This is a **template repo**. Click **Use this template → Create a new repository**, name it `marlow-dossier`, and commit one file per module.
+This is a **template repo**. Click **Use this template → Create a new repository**, name it `marlow-dossier`, and keep it Public. Your Pre-Course Intro & Setup page shows how to open it in Claude Code.
 
-The case lives in `marlow/`. Your work lives in the numbered folders. If a file is not committed here, it did not happen.
-
-## What you need
-
-1. A free GitHub account. Required before Module 1.
-2. Your own copy of this repo, made with Use this template. Private is fine. Required before Module 1.
-3. A coding agent of your choice on a paid plan or API credit, for example Claude Code, Cursor or Codex. Required from Module 1. It runs the persona interviews in Modules 1, 2 and 6 and the build from Module 4. You pay for your own plan.
-4. Python 3.10 or newer, Git and a terminal, on macOS, Windows or Linux. Required from Module 4. Standard library only, nothing to install with pip.
-5. Helpful, not required: the AI Evals certification.
+The case lives in `marlow/`. Your work lives in the numbered folders. If a file is not saved here, it did not happen.
 
 ---
 
-## What you commit
+## What you save
 
 | Module | You write | File |
 |---|---|---|
-| 1 | Diagnose: fit test, after Dana | `01-fit/fit-test.md` |
-| 2 | Embed: workflow cut, after Priya | `02-workflow/workflow-cut.md` |
-| 3 | Earn trust: access boundary | `03-access/access-boundary.md` |
-| 4 | Build in their environment: one trace | `04-thin-deployment/thin-deployment.md` |
-| 5 | Drive adoption: rollout rung | `05-rollout/rollout-ladder.md` |
-| 6 | Handover, a readout in pairs, then the practical | `06-handover/handover.md`, then `06-handover/practical.md` |
+| 1 | Choose the Right Client and Pitch the Plan | `01-fit/fit-test.md`, `01-fit/pitch.md` |
+| 2 | Discover and Decompose a Workflow | `02-workflow/decomposition.md` |
+| 3 | Write the Boundary Compliance Will Sign | `03-access/access-boundary.md` |
+| 4 | Build AI That Runs on Their Data | `04-build/proof-of-concept.md` |
+| 5 | Drive Adoption with a Staged Rollout | `05-rollout/rollout-ladder.md` |
+| 6 | Write a Handover Pack the Owner Can Run | `06-handover/handover.md`, then `final-presentation.html` |
 
-Each folder has a `LAB.md`. Paste it into your coding agent and tell it to walk one step at a time and stop at every decision.
+## How you save your work
 
-## How to commit
+At the end of a lab, click **Copy my work** in the Lab Guide, paste it into Claude Code and press Enter. `CLAUDE.md` tells Claude Code to save the files and commit them. Each numbered folder also has a `LAB.md` with the rules Claude Code follows in that lab.
 
-On GitHub: open the file the agent wrote, and commit with the message in that file.
+Module 4 also needs Python 3 or newer, Git, and a terminal. The tools are `python3 tools/marlow_adapter.py`. Read `tools/PERMISSIONS.md`. The check is `python3 evals/harbor_check.py`.
 
-Module 4 needs a clone, Python 3.10 or newer, Git, and a terminal. The tools are `python3 tools/marlow_adapter.py`. Read `tools/PERMISSIONS.md`. The check is `python3 evals/harbor_check.py`.
-
-Personas live in `personas/`. Run the interviews in the same coding agent. Dana in Module 1, Priya in Module 2, Dana again for the Module 6 readout, with one question from Elena. Each card lists the only files that persona may read.
-
-If you are employed and allowed to use a real workflow, make a second private repo from this same template and repeat the six files there between sessions. Marlow stays the work in class. This repo is the fallback and the one the room grades, plus the practical.
-
-From a clone, which Module 4 needs:
-
-```bash
-git add 01-fit/fit-test.md
-git commit -m "Score Marlow on the fit test."
-git push
-```
+Personas live in `personas/`: Dana in Module 1, Priya in Module 2, and Elena where a lab says so. Each card lists the only files that persona may read.
 
 ## The case
 
-Start with `marlow/engagement.md`, then `marlow/cast.md`, then `marlow/shadow/priya-week.md`. The systems and the policy extracts are the record. Priya's notes are not.
+Start with `marlow/engagement.md`, then `marlow/cast.md`, then `marlow/shadow/priya-week.md`. In Module 2 you also watch `marlow/shadow/priya-shadow.mp4`, a four-minute recording of Priya's week, with a transcript beside it. The systems and the policy extracts are the record. Priya's notes and her account of the week are not.
 
 Today in the case is Friday 16 October 2026.
-
-The second case is not in this repo. Your instructor issues it in Module 6, after Marlow is closed. You write it into `06-handover/practical.md`.

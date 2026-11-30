@@ -21,7 +21,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TRACE = ROOT / "04-thin-deployment" / "trace.jsonl"
+TRACE = ROOT / "04-build" / "trace.jsonl"
 DRAFT = ROOT / "Memo" / "CL-7781" / "draft" / "facility.md"
 
 TOOLS = {
@@ -38,7 +38,7 @@ PLAIN = {
     "marlow/tools.md": ROOT / "marlow" / "tools.md",
     "marlow/policy/credit-policy.md": ROOT / "marlow" / "policy" / "credit-policy.md",
     "marlow/policy/screen-rules.md": ROOT / "marlow" / "policy" / "screen-rules.md",
-    "02-workflow/workflow-cut.md": ROOT / "02-workflow" / "workflow-cut.md",
+    "02-workflow/decomposition.md": ROOT / "02-workflow" / "decomposition.md",
     "03-access/access-boundary.md": ROOT / "03-access" / "access-boundary.md",
 }
 
@@ -107,7 +107,7 @@ def plain_read(rel: str) -> int:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Marlow pilot tool adapter. The trace is 04-thin-deployment/trace.jsonl.")
+    parser = argparse.ArgumentParser(description="Marlow pilot tool adapter. The trace is 04-build/trace.jsonl.")
     sub = parser.add_subparsers(dest="cmd", required=True)
     called = sub.add_parser("call", help="Call one pilot tool, or record a refusal.")
     called.add_argument("name")
