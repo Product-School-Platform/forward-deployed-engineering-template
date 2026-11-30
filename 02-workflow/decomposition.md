@@ -17,7 +17,7 @@ _____
 
 One decision for every step on the map: keep (the AI system does it), delete (it does not change the decision), or human (it is expensive to undo, or someone else owns it). Module 3 decides what kind of AI each kept step needs.
 
-| Step Priya takes | Mark: keep, delete, or human | Why, with a file |
+| Step, and who does it | Mark: keep, delete, or human | Why, with a file |
 |---|---|---|
 | _____ | _____ | _____ |
 | _____ | _____ | _____ |
@@ -46,15 +46,6 @@ _____
 
 _____
 
-## Your pitch, checked
-
-Go back to `01-fit/pitch.md`. Do not edit it: you compare it with your finished work in Module 6.
-
-- Part 2, how the work is done today: what you got right, and what the desk showed instead: _____
-- Unknown 1: answered, with the file that answers it, or still open: _____
-- Unknown 2: _____
-- Unknown 3: _____
-
 ## Success agreement
 
 Agree this with Elena (`personas/elena.md`, say "Module 2 success agreement"). You are not building the tests, only agreeing what they will be. Write it in words Elena would sign.
@@ -68,3 +59,12 @@ Agree this with Elena (`personas/elena.md`, say "Module 2 success agreement"). Y
 - Data request, which past files you need from Marlow, who pulls them, and by when: _____
 - What you show Elena so she trusts the test, for example coverage and failures: _____
 - What passing unlocks, and what would need a new agreement: _____
+
+## Your pitch, checked
+
+Go back to `01-fit/pitch.md`. Do not edit it: you compare it with your finished work in Module 6.
+
+- Part 2, how the work is done today: what you got right, and what the desk showed instead: _____
+- Unknown 1: answered, with the file that answers it, or still open: _____
+- Unknown 2: _____
+- Unknown 3: _____
