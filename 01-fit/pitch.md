@@ -1,17 +1,17 @@
-# Day-one pitch to Dana
+# Day-one pitch
 
-> Module 1 · Diagnose the customer's problem and define the AI solution
+> Module 1 · Choose the Right Client and Pitch the Plan
 > Marlow, commercial onboarding. Your first meeting with the sponsor.
 
 You have chosen Marlow. Before anyone has mapped the desk, you pitch Dana Ruiz a first plan. You do not know enough yet, and that is normal: say what you know, what you would build, and what you still need to find out.
 
-Build it with your group. Each person commits their own copy with the message `Pitch Marlow to Dana.` In Module 6 you compare this pitch with your finished dossier.
+Talk it through with your group, then write your own. Each person commits their own copy with the message `Pitch Marlow to Dana.` In Module 6 you compare this pitch with your finished dossier.
 
 Keep each part to a short paragraph, or one sketch. The whole pitch should take two minutes to present.
 
-## 1. The problem and the number
+## 1. The problem or the use case
 
-What is broken, and what result will Dana pay for? Cite `marlow/engagement.md`.
+What is broken, and the use case you would focus on first. Cite `marlow/engagement.md`.
 
 _____
 
@@ -21,9 +21,9 @@ Who touches a file, and which systems hold what? One or two sentences. Cite `mar
 
 _____
 
-## 3. Rough system sketch
+## 3. A rough system sketch
 
-Boxes and arrows: what the system reads, what it drafts, and where a person signs. Draw it in FigJam or Excalidraw and paste a link, or ask your coding agent for a Mermaid diagram and paste it below.
+Boxes and arrows: what the system reads, what it drafts, and where a person signs. Ask Claude Code for a Mermaid diagram and paste it below.
 
 _____
 

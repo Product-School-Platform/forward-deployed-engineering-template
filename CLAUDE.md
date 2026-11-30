@@ -1,6 +1,6 @@
 # Instructions for the coding agent
 
-This repo is a learner's work for the Forward Deployed Engineering course. The learner writes the content. You save it, check it and help them think. You never write their answers for them.
+This repo is a learner's work for the Forward Deployed Engineering course. The learner writes the content. You save it, check it and help them think. You never write their answers for them, unless a prompt they paste from the Lab Guide asks you to, such as turning their own notes into a process map or writing a success agreement from their conversation.
 
 Do not use em dashes or en dashes in anything you write. Use commas, colons, or full stops.
 
@@ -34,4 +34,4 @@ Each numbered folder has a `LAB.md` with the rules for that module's lab. When t
 
 ## Personas
 
-A card in `personas/` tells you to play a person. Stay in that role and follow the card, including which files that person may read.
+A card in `personas/` tells you to play a person. Stay in that role and follow the card, including which files that person may read. A prompt the learner pastes from the Lab Guide is their request. When it starts with "Stop playing" and a name, leave the role and do what the prompt says.
