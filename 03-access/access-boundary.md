@@ -1,15 +1,15 @@
 # Access boundary
 
 > Module 3 · Design a System for the Client’s Environment
-> Written for the cut in `02-workflow/decomposition.md`. No sixth tool.
+> Written for the decomposition in `02-workflow/decomposition.md`. No sixth tool.
 
 Replace every blank. Commit this file with the message `Write the access boundary.`
 
 The only tools are in `marlow/tools.md`.
 
-## AI type for each kept step
+## AI type for each automated step
 
-Take every step you marked keep in `02-workflow/decomposition.md`, and choose the simplest type that works:
+Take every step you marked automate in `02-workflow/decomposition.md`, and choose the simplest type that works:
 
 - **Deterministic:** code or rules. One right answer, and the same input always gives the same output.
 - **Single model step:** one bounded reading or writing task, inside a fixed sequence of steps.
@@ -17,7 +17,7 @@ Take every step you marked keep in `02-workflow/decomposition.md`, and choose th
 
 If the order of steps can be written down in advance, it is not agentic.
 
-| Step you kept | Deterministic, single model step, or agentic | Why |
+| Step you automated | Deterministic, single model step, or agentic | Why |
 |---|---|---|
 | _____ | _____ | _____ |
 | _____ | _____ | _____ |
