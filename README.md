@@ -29,6 +29,6 @@ Personas live in `personas/`: Dana in Module 1, Priya in Module 2, and Elena whe
 
 ## The case
 
-Start with `marlow/engagement.md`, then `marlow/cast.md`, then `marlow/shadow/priya-week.md`. In Module 2 you also watch `marlow/shadow/priya-shadow.mp4`, a four-minute recording of Priya's week, with a transcript beside it. The systems and the policy extracts are the record. Priya's notes and her account of the week are not.
+Start with `marlow/engagement.md`, then `marlow/cast.md`, then `marlow/shadow/priya-week.md`. In Module 2 you also watch `marlow/shadow/priya-shadow.mp4`, a five-minute recording of Priya's week, subtitled with no sound, with a transcript beside it. The systems and the policy extracts are the record. Priya's notes and her account of the week are not.
 
 Today in the case is Friday 16 October 2026.
