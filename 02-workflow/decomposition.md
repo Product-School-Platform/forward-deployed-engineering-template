@@ -7,15 +7,35 @@ Replace every blank. Commit this file with the message `Decompose the Harbor wor
 
 ## Discovery
 
-The gaps between what Priya said and the records, the process as it really runs, and what your Module 1 sketch missed.
+### Process map
+
+| Step | Who does it | System | What it changes | Accountable |
+|---|---|---|---|---|
+| _____ | _____ | _____ | _____ | _____ |
+
+### One gap I checked
+
+The file path, what the record says, and whether the gap is real: _____
+
+### What my sketch missed
 
 _____
 
 ## Steps
 
-- _____
+| Step | Mark | Why |
+|---|---|---|
+| _____ | Keep, Delete or Human | _____ |
 
-## Scores, and the step to build first
+## Scores
+
+Low, Medium or High for each kept step.
+
+| Step | How often | What it costs today | How easily it's fixed | Can you read the data | Who would use it |
+|---|---|---|---|---|---|
+| _____ | _____ | _____ | _____ | _____ | _____ |
+
+## The step to build first
 
 _____
 
