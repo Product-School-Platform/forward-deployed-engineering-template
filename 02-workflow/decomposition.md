@@ -25,11 +25,11 @@ _____
 
 | Step | Mark | Why |
 |---|---|---|
-| _____ | Keep, Delete or Human | _____ |
+| _____ | Delete, Human or Automate | _____ |
 
 ## Scores
 
-Low, Medium or High for each kept step.
+Low, Medium or High for each step marked Automate.
 
 | Step | How often | What it costs today | How easily it's fixed | Can you read the data | Who would use it |
 |---|---|---|---|---|---|

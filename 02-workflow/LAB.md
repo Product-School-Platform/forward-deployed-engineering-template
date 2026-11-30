@@ -12,8 +12,8 @@ Lab 1, run discovery on Priya's workflow:
 
 Lab 2, decompose the workflow and agree success:
 
-4. Ask them to mark every step on the map: delete if removing it changes nothing, human if it is expensive to undo or someone else owns it, keep if neither. A mark of "draft the whole memo" is not a cut.
-5. Point them to `marlow/desk-sample.md` for volumes and cycle times. Ask them to rate each kept step low, medium or high on how often it happens, what it costs today, how easily it is fixed, whether they can read the data, and who would use the result, and to name the step they would build first.
+4. Ask them to mark every step on the map: delete if removing it changes nothing, human if it is expensive to undo or needs someone else's decision or sign-off, automate if neither, meaning an AI system could do it. A mark of "draft the whole memo" is not a cut.
+5. Point them to `marlow/desk-sample.md` for volumes and cycle times. Ask them to rate each step they marked automate low, medium or high on how often it happens, what it costs today, how easily it is fixed, whether they can read the data, and who would use the result, and to name the step they would build first.
 6. Ask which step a person keeps, and their role. Ask for at least two questions they would put to Priya in a follow-up session, each tied to a step on the map. If an answer would not change the map, ask what question would.
 7. The learner agrees success with Elena using `personas/elena.md`, saying "Module 2 success agreement". You do not play Elena, and you do not give her Harbor's files. About five minutes.
 8. Walk the success agreement in `02-workflow/decomposition.md` one line at a time: inputs, output, what counts as correct, the golden set and who labels it, the data request (which past files, who pulls them, and by when), and what passing unlocks. Ask, then write their words. If the golden set is invented files, or labelled by the learner instead of Elena, or overlaps with what they build with, ask them to fix it. Do not build any tests.
