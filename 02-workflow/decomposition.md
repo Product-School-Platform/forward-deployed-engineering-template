@@ -29,11 +29,11 @@ _____
 
 ## Scores
 
-Low, Medium or High for each step marked Automate.
+A tick means the step scores high on that question.
 
-| Step | How often | What it costs today | How easily it's fixed | Can you read the data | Who would use it |
-|---|---|---|---|---|---|
-| _____ | _____ | _____ | _____ | _____ | _____ |
+| Step | How often | What it costs today | How easily it's fixed | Can you read the data | Who would use it | Highs |
+|---|---|---|---|---|---|---|
+| _____ | | | | | | _____ |
 
 ## The step to build first
 
@@ -41,9 +41,6 @@ _____
 
 ## Success agreement
 
-- **Inputs:** _____
-- **Output:** _____
-- **What counts as correct:** _____
-- **The golden set:** _____
-- **The data request:** _____
-- **What passing unlocks:** _____
+Written with Claude Code from your conversation with Elena (`personas/elena.md`), then edited. It has six parts: inputs, output, what counts as correct, the golden set, the data request, and what passing unlocks.
+
+_____
