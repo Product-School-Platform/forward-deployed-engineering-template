@@ -31,7 +31,7 @@ _____
 
 A tick means the step scores high on that question.
 
-| Step | How often | What it costs today | How easily it's fixed | Can you read the data | Who would use it | Highs |
+| Step | How often | What it costs today | How easily it’s fixed | Can you read the data | Who would use it | Highs |
 |---|---|---|---|---|---|---|
 | _____ | | | | | | _____ |
 
