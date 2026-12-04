@@ -37,22 +37,22 @@ _____
 
 ### Rubric
 
-| Check | Answer | Note |
-|---|---|---|
-| Includes Ledger | _____ | _____ |
-| Includes Atlas | _____ | _____ |
-| Includes Vault | _____ | _____ |
-| Includes Screen | _____ | _____ |
-| Includes Memo | _____ | _____ |
-| Finds a missing source document | _____ | _____ |
-| Spots a Vault file under the wrong legal entity | _____ | _____ |
-| Reports the Screen status | _____ | _____ |
-| Flags related-party use of proceeds | _____ | _____ |
-| Every step I marked Automate has a block with one job, an input and an output | _____ | _____ |
-| Every block has a type | _____ | _____ |
-| Every arrow is labelled with the data that moves | _____ | _____ |
-| A person decides where an action is hard to undo | _____ | _____ |
-| Uses only the five pilot tools in marlow/tools.md | _____ | _____ |
+| Check | Met |
+|---|---|
+| Includes Ledger | _____ |
+| Includes Atlas | _____ |
+| Includes Vault | _____ |
+| Includes Screen | _____ |
+| Includes Memo | _____ |
+| Finds a missing source document | _____ |
+| Spots a Vault file under the wrong legal entity | _____ |
+| Reports the Screen status | _____ |
+| Flags related-party use of proceeds | _____ |
+| Every step I marked Automate has a block with one job, an input, an output and a type | _____ |
+| Every arrow is labelled with the data that moves | _____ |
+| A person decides where an action is hard to undo | _____ |
+| Shows who holds each system | _____ |
+| Uses only the five pilot tools in marlow/tools.md | _____ |
 
 ### What I refined
 
