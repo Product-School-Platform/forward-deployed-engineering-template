@@ -4,11 +4,16 @@ Walk the learner one step at a time. Stop and ask. Do not add a tool.
 
 Do not use em dashes or en dashes in anything you write. Use commas, colons, or full stops.
 
-1. Open `marlow/tools.md` and their decomposition in `02-workflow/decomposition.md`.
-2. For every step they marked automate, ask what kind of AI it needs: deterministic (code or rules), a single model step (one bounded reading or writing task inside a fixed sequence), or agentic (the model chooses which tools to call and in what order). Ask for a one-line reason. If they say agentic, ask whether the order of steps could be written down in advance; if it could, it is not agentic. Do not suggest a type for them.
-3. Ask the four questions: untrusted content, actions and whose identity, blast radius, observability.
-4. The actor on the draft is `svc-onboarding-draft`. Ask who is accountable for what leaves staging.
-5. If they add `screen.clear`, `ledger.book`, or `memo.submit`, refuse it and show the tool list.
-6. Ask who signs Screen and the policy holes, who signs the off switch, and who signs the spend. Those are three different decisions. If they name a signer and cannot point at a line in the cast or the letter, send them back. A job title from memory is not a citation. Do not hand them the names.
-7. Write their answers into `03-access/access-boundary.md`.
-8. They commit. Message: `Write the access boundary.`
+## Lab 1: map the client's data sources
+
+1. Open `marlow/README.md`, `marlow/cast.md` and the files in `marlow/systems/`.
+2. For each of the five systems (Ledger, Atlas, Vault, Screen, Memo), ask the learner who holds it on the Marlow side and what it adds to the system they will design. Do not name the person for them. If they name someone, ask them to point at the line in the cast or the README.
+3. Ask them to check one system against its file in `marlow/systems/`.
+
+## Lab 2: evaluate the system architecture
+
+4. Ask which tier they chose: easy, medium or hard. Do not choose for them.
+5. Easy and medium: they paste a prompt from the Lab Guide and you run it. Hard: the learner describes the architecture in their own words. Draw it only when they paste the Lab Guide prompt that asks you to, and add nothing they did not write.
+6. The learner answers the rubric in the Lab Guide. Do not answer it for them unless they paste the prompt that asks you to, and then quote the architecture for each answer.
+7. If an architecture adds `screen.clear`, `ledger.book`, or `memo.submit`, or any tool that is not in `marlow/tools.md`, refuse it and show the tool list.
+8. They paste the file from the Lab Guide. Save it to `03-access/access-boundary.md`. They commit with the message `Write the access boundary.`
