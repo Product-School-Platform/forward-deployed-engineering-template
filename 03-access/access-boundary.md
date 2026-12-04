@@ -1,59 +1,69 @@
 # Access boundary
 
 > Module 3 · Design a System for the Client’s Environment
-> Written for the decomposition in `02-workflow/decomposition.md`. No sixth tool.
+> Client Harbor & Co, CL-7781, facility FAC-1844.
 
 Replace every blank. Commit this file with the message `Write the access boundary.`
 
-The only tools are in `marlow/tools.md`.
+## Who holds what
 
-## AI type for each automated step
+| System | Who holds it | What I would ask them for | The data it gives the design |
+|---|---|---|---|
+| Ledger | _____ | _____ | _____ |
+| Atlas | _____ | _____ | _____ |
+| Vault | _____ | _____ | _____ |
+| Screen | _____ | _____ | _____ |
+| Memo | _____ | _____ | _____ |
 
-Take every step you marked automate in `02-workflow/decomposition.md`, and choose the simplest type that works:
+### One system I checked
 
-- **Deterministic:** code or rules. One right answer, and the same input always gives the same output.
-- **Single model step:** one bounded reading or writing task, inside a fixed sequence of steps.
-- **Agentic:** the model decides which tools to call, and in what order.
+_____
 
-If the order of steps can be written down in advance, it is not agentic.
+## System architecture
 
-| Step you automated | Deterministic, single model step, or agentic | Why |
-|---|---|---|
-| _____ | _____ | _____ |
-| _____ | _____ | _____ |
-| _____ | _____ | _____ |
+Tier: _____
 
-## Four questions
+### Before: my process map
 
-1. **Untrusted content.** What may be quoted, and what is not an order?
-   - _____
-2. **Actions, and whose identity.** Who is the actor on the draft, and who is accountable for anything that leaves staging?
-   - _____
-3. **Blast radius.** What can a wrong draft change before a person sees it?
-   - _____
-4. **Observability.** What does the trace have to show?
-   - _____
+_____
 
-## Tools
+### Proposed architecture
 
-Allowed: _____
+_____
 
-Refused: _____
+```mermaid
+_____
+```
 
-## Egress
+### Rubric
 
-Outbound goes only to: _____
+| Check | Met |
+|---|---|
+| Includes Ledger | _____ |
+| Includes Atlas | _____ |
+| Includes Vault | _____ |
+| Includes Screen | _____ |
+| Includes Memo | _____ |
+| Finds a missing source document | _____ |
+| Spots a Vault file under the wrong legal entity | _____ |
+| Reports the Screen status | _____ |
+| Flags related-party use of proceeds | _____ |
+| Every step I marked Automate has a block with one job, an input, an output and a type | _____ |
+| Every arrow is labelled with the data that moves | _____ |
+| A person decides where an action is hard to undo | _____ |
+| Shows who holds each system | _____ |
+| Uses only the five pilot tools in marlow/tools.md | _____ |
 
-## Off switch
+### What I refined
 
-Who turns the draft off the same day, without the model agreeing: _____
+_____
 
-What the relationship manager does that hour: _____
+### After: my refined architecture
 
-## Signers
+```mermaid
+_____
+```
 
-| Decision | Signs | Does not sign |
-|---|---|---|
-| Screen, and the policy holes | _____ | _____ |
-| The off switch | _____ | _____ |
-| The spend | _____ | _____ |
+### What the architecture shows that my process map did not
+
+_____
