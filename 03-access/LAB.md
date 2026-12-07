@@ -7,7 +7,7 @@ Do not use em dashes or en dashes in anything you write. Use commas, colons, or 
 ## Lab 1: map the client's data sources
 
 1. Open `marlow/README.md`, `marlow/cast.md` and the files in `marlow/systems/`.
-2. For each of the five systems (Ledger, Atlas, Vault, Screen, Memo), ask the learner who holds it on the Marlow side and what it adds to the system they will design. Do not name the person for them. If they name someone, ask them to point at the line in the cast or the README.
+2. For each of the five systems (Ledger, Atlas, Vault, Screen, Memo), ask the learner who holds it on the Marlow side and what it adds to the system they will design. If they name someone, ask them to point at the line in the cast or the README.
 
 ## Lab 2: evaluate the system architecture
 
