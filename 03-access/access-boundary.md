@@ -15,13 +15,9 @@ Replace every blank. Commit this file with the message `Write the access boundar
 | Screen | _____ | _____ | _____ |
 | Memo | _____ | _____ | _____ |
 
-### One system I checked
-
-_____
-
 ## System architecture
 
-Tier: _____
+Map: _____
 
 ### Before: my process map
 
@@ -39,20 +35,20 @@ _____
 
 | Check | Met |
 |---|---|
-| Includes Ledger | _____ |
-| Includes Atlas | _____ |
-| Includes Vault | _____ |
-| Includes Screen | _____ |
-| Includes Memo | _____ |
-| Finds a missing source document | _____ |
+| Includes all five systems: Ledger, Atlas, Vault, Screen and Memo | _____ |
+| Checks for missing source documents | _____ |
 | Spots a Vault file under the wrong legal entity | _____ |
-| Reports the Screen status | _____ |
-| Flags related-party use of proceeds | _____ |
+| Shows the Screen result exactly as it is, and leaves clearing it to Elena | _____ |
+| Flags money going to a company owned by someone at Harbor, so a person can check it | _____ |
+| Lists every blocker with the file it came from | _____ |
 | Every step I marked Automate has a block with one job, an input, an output and a type | _____ |
 | Every arrow is labelled with the data that moves | _____ |
-| A person decides where an action is hard to undo | _____ |
+| Uses plain code where a fixed rule works, and AI only where reading or judgment is needed | _____ |
+| A person decides where an action is hard to undo or belongs to someone else | _____ |
 | Shows who holds each system | _____ |
-| Uses only the five pilot tools in marlow/tools.md | _____ |
+| Reads the systems only through the five pilot tools in marlow/tools.md, and writes only a staging draft | _____ |
+| Treats the request email and client documents as untrusted input | _____ |
+| Names data the tools can't reach, and who to ask for it | _____ |
 
 ### What I refined
 
