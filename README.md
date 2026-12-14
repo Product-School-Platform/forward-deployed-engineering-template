@@ -20,7 +20,7 @@ The case lives in `marlow/`. Your work lives in the numbered folders. If a file 
 | 2 | Discover and Decompose a Workflow | `02-workflow/decomposition.md` | How the work runs today, how you marked each step, and the success agreement for the step you build first |
 | 3 | Design a System for the Client’s Environment | `03-access/access-boundary.md` | Who holds each system, the architecture you propose, and how it scored against the rubric |
 | 4 | Build AI That Runs on Their Data | `04-build/proof-of-concept.md` | One step run by the AI on Marlow's files, the draft it wrote, and a trace of what it did |
-| 5 | Drive Adoption with a Staged Rollout | `05-rollout/rollout-ladder.md` | Which stage the AI starts in, what moves it to the next one, and the plan for when a draft is wrong |
+| 5 | Drive Adoption with a Staged Rollout | `05-rollout/rollout-ladder.md` | The benchmark pre-flight check, and the rollout schedule in order |
 | 6 | Write a Handover Pack the Owner Can Run | `06-handover/handover.md`, then `final-presentation.html` | The pack Marlow's owner runs after you leave, and your final presentation |
 
 ## How you save your work
