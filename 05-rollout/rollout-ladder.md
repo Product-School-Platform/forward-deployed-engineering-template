@@ -3,7 +3,7 @@
 > Module 5 · Drive adoption with a staged rollout
 > The Marlow pilot, from the first test to the last site.
 
-Replace every blank. Commit this file with the message `Plan the Marlow rollout.`.
+Replace every blank. Commit this file with the message `Plan the Marlow rollout.`
 
 ## The benchmark pre-flight check
 
