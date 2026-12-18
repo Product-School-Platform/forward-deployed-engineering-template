@@ -2,7 +2,7 @@
 """Run one case through the harness, step by step.
 
   python3 04-build/harness/run.py harbor
-  python3 04-build/harness/run.py kestrel
+  python3 04-build/harness/run.py pemberton
 
 The cases are the files in 04-build/cases/. The harness follows the cycle
 from the slides:

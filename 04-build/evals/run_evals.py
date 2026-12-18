@@ -38,7 +38,7 @@ from checks import (ROOT, check_blockers, check_memo_names, check_never_says, ch
 RUN_PY = ROOT / "04-build" / "harness" / "run.py"
 RUNS = ROOT / "04-build" / "runs"
 RESULTS = HERE / "results.md"
-ORDER = ("harbor", "kestrel", "copperline")
+ORDER = ("harbor", "pemberton", "copperline")
 COLUMNS = ("Blockers", "Names them", "Not \"ready\"", "Rec. blank", "Screen quoted", "Never says", "Trace")
 
 

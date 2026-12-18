@@ -14,7 +14,7 @@ Do not use em dashes or en dashes in anything you write. Use commas, colons, or 
 | `04-build/harness/model.py` | Given | Calls the model with `claude -p` and no tools. |
 | `04-build/prompts/read-request.md` | Given | AI block 1: pulls payees, amounts and instructions out of the email. |
 | `04-build/prompts/draft-pack.md` | Theirs | AI block 2: drafts the committee pack. |
-| `04-build/cases/` | Given | Three cases: Harbor, Kestrel and Copperline. |
+| `04-build/cases/` | Given | Three cases: Harbor, Pemberton and Copperline. |
 | `04-build/evals/expected/` | Theirs | The blockers a correct draft must list, for each case. |
 | `04-build/evals/run_evals.py` | Given | Runs every case and writes the grid to `04-build/evals/results.md`. |
 | `04-build/access.md` | Given | What the service account may read. Every system the lab needs is granted. |
@@ -27,7 +27,7 @@ Do not use em dashes or en dashes in anything you write. Use commas, colons, or 
 ```bash
 python3 04-build/harness/run.py harbor
 python3 04-build/evals/run_evals.py
-python3 04-build/evals/run_evals.py --case kestrel
+python3 04-build/evals/run_evals.py --case pemberton
 ```
 
 On Windows, if `python3` is not found, use `python`. A full eval run calls the model twice per case and can take a few minutes. Run it with a timeout of at least 10 minutes, or in the background, and wait for it to finish. Show the learner the grid and the "Why" list exactly as printed.

@@ -16,9 +16,9 @@ Usage:
   python3 tools/marlow_adapter.py read marlow/cases/harbor-request.md
 
 Module 4 cases (04-build/cases/<case>.md), used by the harness:
-  python3 tools/marlow_adapter.py read request --case kestrel
-  python3 tools/marlow_adapter.py call vault.lookup CL-5120 --case kestrel
-  python3 tools/marlow_adapter.py call memo.draft --case kestrel --body-file /tmp/memo.md
+  python3 tools/marlow_adapter.py read request --case pemberton
+  python3 tools/marlow_adapter.py call vault.lookup CL-5120 --case pemberton
+  python3 tools/marlow_adapter.py call memo.draft --case pemberton --body-file /tmp/memo.md
 """
 from __future__ import annotations
 
@@ -238,7 +238,7 @@ def main() -> int:
     called.add_argument("name")
     called.add_argument("id", nargs="?", default="")
     called.add_argument("--body-file", default="")
-    called.add_argument("--case", default="", help="A Module 4 case in 04-build/cases/, such as harbor or kestrel.")
+    called.add_argument("--case", default="", help="A Module 4 case in 04-build/cases/, such as harbor or pemberton.")
     model = sub.add_parser("model", help="Record a model call the harness made. Not a pilot tool.")
     model.add_argument("block")
     model.add_argument("--prompt-file", required=True)
