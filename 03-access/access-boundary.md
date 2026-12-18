@@ -41,7 +41,7 @@ _____
 | Shows the Screen result exactly as it is, and leaves clearing it to Elena | _____ |
 | Flags money going to a company owned by someone at Harbor, so a person can check it | _____ |
 | Lists every blocker with the file it came from | _____ |
-| Every step I marked Automate in Module 2 has its own block, which says what it takes in, what it produces, and whether it is code or AI | _____ |
+| Every step I marked Automate in Module 2 has its own block, which says what it takes in, what it produces, and which type it is: deterministic, a workflow with a model step, or agentic | _____ |
 | Every arrow is labelled with the data that moves | _____ |
 | Uses plain code where a fixed rule works, and AI only where reading or judgment is needed | _____ |
 | A person decides where an action is hard to undo or belongs to someone else | _____ |
