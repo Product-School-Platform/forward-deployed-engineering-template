@@ -41,14 +41,14 @@ _____
 | Shows the Screen result exactly as it is, and leaves clearing it to Elena | _____ |
 | Flags money going to a company owned by someone at Harbor, so a person can check it | _____ |
 | Lists every blocker with the file it came from | _____ |
-| Every step I marked Automate has a block with one job, an input, an output and a type | _____ |
+| Every step I marked Automate in Module 2 has its own block, which says what it takes in, what it produces, and whether it is code or AI | _____ |
 | Every arrow is labelled with the data that moves | _____ |
 | Uses plain code where a fixed rule works, and AI only where reading or judgment is needed | _____ |
 | A person decides where an action is hard to undo or belongs to someone else | _____ |
 | Shows who holds each system | _____ |
-| Reads the systems only through the five pilot tools in marlow/tools.md, and writes only a staging draft | _____ |
-| Treats the request email and client documents as untrusted input | _____ |
-| Names data the tools can't reach, and who to ask for it | _____ |
+| Uses only the five tools in marlow/tools.md, and only writes a draft memo. It never sends or approves anything | _____ |
+| Does not follow instructions written in the client's email or documents | _____ |
+| Lists any data the tools can't get, and who at Marlow to ask for it | _____ |
 
 ### What I refined
 
