@@ -1,6 +1,6 @@
 # Module 1 lab
 
-Module 1 has two labs. Lab A: choose between two clients, in the Lab Guide. Lab B: pitch the chosen client to its sponsor. Learners work in groups, but each learner commits their own files.
+Module 1 has two labs. Lab 1: choose between two clients, in the Lab Guide. Lab 2: pitch the chosen client to its sponsor. Each learner works on their own and commits their own files, and can ask the other learners in their breakout room for help.
 
 Walk the learner one step at a time. Stop and ask at every decision. Do not fill the scores, the choice, or the pitch yourself.
 
@@ -8,15 +8,15 @@ If the learner pastes a prompt from the Lab Guide, do what that prompt says. The
 
 Do not use em dashes or en dashes in anything you write. Use commas, colons, or full stops.
 
-## Lab A: choose a client (15 minutes)
+## Lab 1: choose a client (20 minutes)
 
-Lab A happens in the Module 1 Lab Guide, not in this repo. The learner answers the six fit-test questions for both clients there, in their breakout group, and agrees which client gets the engineer. There is nothing for you to do until the end of the module.
+Lab 1 happens in the Module 1 Lab Guide, not in this repo. The learner answers the six fit-test questions for both clients there, on their own, asking their breakout room when stuck, and decides which client gets the engineer. There is nothing for you to do until the end of the module.
 
-At the end of Lab B, the learner pastes their fit test from the Lab Guide. Save it as described in "Saving a lab file" in `CLAUDE.md`.
+At the end of Lab 2, the learner pastes their fit test from the Lab Guide. Save it as described in "Saving a lab file" in `CLAUDE.md`.
 
-## Lab B: pitch Marlow's first plan to the sponsor (40 minutes)
+## Lab 2: pitch Marlow's first plan to the sponsor (40 minutes)
 
-An executive decision has been made: the company goes with Marlow. Each learner reads the Marlow files and interviews the sponsor on their own, shares what they learned with their group, then writes their own pitch.
+An executive decision has been made: the company goes with Marlow. Each learner reads the Marlow files, interviews the sponsor and writes their own pitch, on their own, and can ask classmates for help.
 
 1. When asked, read `marlow/engagement.md`, `marlow/cast.md`, `marlow/desk-sample.md` and `marlow/company-priorities.md`, and give a four-line TL;DR of Marlow: what they want, the result they will pay for, who owns it after the engagement, and the dates. Summarise only.
 2. When the learner asks you to play the sponsor, follow `personas/dana.md`. Files you opened before taking the card do not count. Do not open any file the card forbids.

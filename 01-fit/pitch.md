@@ -1,11 +1,11 @@
-# Day-one pitch
+# Kickoff pitch
 
 > Module 1 · Choose the Right Client and Pitch the Plan
 > Marlow, commercial onboarding. Your first meeting with the sponsor.
 
 You have chosen Marlow. Before anyone has mapped the desk, you pitch Dana Ruiz a first plan. You do not know enough yet, and that is normal: say what you know, what you would build, and what you still need to find out.
 
-Talk it through with your group, then write your own. Each person commits their own copy with the message `Pitch Marlow to Dana.` In Module 6 you compare this pitch with your finished dossier.
+Write your own pitch and commit it with the message `Pitch Marlow to Dana.` In Module 6 you compare this pitch with your finished dossier.
 
 Keep each part to a short paragraph, or one sketch. The whole pitch should take two minutes to present.
 
@@ -23,7 +23,7 @@ _____
 
 ## 3. A rough system sketch
 
-Boxes and arrows: what the system reads, what it drafts, and where a person signs. Ask Claude Code for a Mermaid diagram and paste it below.
+Write the steps of your plan, with an arrow to the next step: what the system reads, what it drafts, and where a person signs. Once all six parts are written, if you have time, ask Claude Code for a Mermaid diagram and paste it below.
 
 _____
 

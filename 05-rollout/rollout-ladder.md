@@ -1,29 +1,14 @@
-# Rollout rung
+# Rollout plan
 
 > Module 5 · Drive adoption with a staged rollout
-> Harbor today. The rungs change who uses the draft. They do not add a tool.
+> The Marlow pilot, from the first test to the last site.
 
-Replace every blank. Commit this file with the message `Place Harbor on a rung.`
+Replace every blank. Commit this file with the message `Plan the Marlow rollout.`
 
-## Today
+## The benchmark pre-flight check
 
-- Rung (shadow, assisted, or supervised): _____
-- Evidence: _____
+> Move to integrated testing when _____ reaches _____ on _____, and _____ has not been triggered.
 
-## Gate to the next rung
+## Schedule
 
-Write the gate in Dana's numbers or in Elena's returns. Write what that rung does not unlock. `memo.submit` stays off the list.
-
-- Next rung: _____
-- Gate: _____
-- Still refused: _____
-
-## Incident path
-
-| When | Who | Does |
-|---|---|---|
-| The draft is wrong | _____ | _____ |
-| That hour | _____ | _____ |
-| A wrong figure left the building | _____ | _____ |
-
-If the path depends on the agent stopping itself, rewrite it.
+_____

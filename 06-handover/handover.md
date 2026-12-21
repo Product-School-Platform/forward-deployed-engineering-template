@@ -1,44 +1,41 @@
-# Handover
+# Handover pack
 
-> Module 6 · Write a handover pack the owner can run
-> The pack Sam can run after 18 December 2026.
+> Module 6 · Write a Handover Pack the Owner Can Run
+> Client Marlow Commercial Banking
+> Write this in the Module 6 Lab Guide if you can. It builds the file from your answers and gives you the text to paste into Claude Code. Use this file only if the page will not load.
 
-Replace every blank. Commit this file with the message `Write the Marlow handover.` Then close the Marlow files.
+Replace every blank. Commit this file with the message `Write the Marlow handover.`
 
-## Runbook
+## Who takes over
 
-Four pages, enough that two analysts can run Tuesday. Link the files they open. Do not paste the whole case.
+Technical owner: _____
 
-_____
+Domain champion: _____
 
-### What stays in the runbook
+Why these two: _____
 
-The edge that is this customer's policy, not a platform change: _____
-
-## Owner
-
-Name, and why it is not the person who uses the draft: _____
-
-## Evals
-
-The checks an operator can re-run. Dana's two numbers, and the blockers a trace has to catch.
+## Final pack, after testing
 
 _____
 
-## Access review
+## What I kept, and why
 
-What is still allowed, what is still refused, and who signs: _____
+Kept: _____
 
-## Off switch
+Why: _____
 
-_____
+## How it held up
 
-## End date
+My calls on the three notifications:
 
-Written in the pack: _____
+1. Wrong legal entity in a Vault file: _____
 
-## Platform note
+2. Median cycle time 7 days over 15 files: _____
 
-A pattern from more than one file. The desk sample is the source. A note that only retells Harbor fails.
+3. Elena asks why a file was marked ready: _____
 
-_____
+Where the technical owner made a different call from mine, or could not: _____
+
+What I changed in the pack: _____
+
+Would they take on the desk with the pack: _____
