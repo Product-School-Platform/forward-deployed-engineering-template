@@ -18,8 +18,8 @@ The case lives in `marlow/`. Your work lives in the numbered folders. If a file 
 |---|---|---|---|
 | 1 | Choose the Right Client and Pitch the Plan | `01-fit/fit-test.md`, `01-fit/pitch.md` | Your fit test for the two clients, and your kickoff pitch for Marlow |
 | 2 | Discover and Decompose a Workflow | `02-workflow/decomposition.md` | How the work runs today, how you marked each step, and the success agreement for the step you build first |
-| 3 | Design a System for the Client’s Environment | `03-access/access-boundary.md` | Who holds each system, the architecture you propose, and how it scored against the rubric |
-| 4 | Build AI That Runs on Their Data | `04-build/proof-of-concept.md` | Your prompt for drafting the committee pack, the expected answers and eval grid that test it, and the memo it drafts on Marlow's files |
+| 3 | Design a System for the Client’s Environment | `03-access/access-boundary.md` | Who holds each system, the design you propose, and how it did against the checklist |
+| 4 | Build AI That Runs on Their Data | `04-build/proof-of-concept.md` | Your prompt for drafting the committee memo, the expected answers and eval grid that test it, and the memo it drafts on Marlow's files |
 | 5 | Drive Adoption with a Staged Rollout | `05-rollout/rollout-ladder.md`, `05-rollout/incident-note.md` | The benchmark pre-flight check and the rollout schedule in order, then the incident note from the go-live |
 | 6 | Write a Handover Pack the Owner Can Run | `06-handover/handover.md`, then `final-presentation.html` | The pack Marlow's owner runs after you leave, and your final presentation |
 
@@ -27,7 +27,7 @@ The case lives in `marlow/`. Your work lives in the numbered folders. If a file 
 
 At the end of a lab, click **Copy my work** in the Lab Guide, paste it into Claude Code and press Enter. `CLAUDE.md` tells Claude Code to save the files and commit them. Each numbered folder also has a `LAB.md` with the rules Claude Code follows in that lab.
 
-Module 4 also needs Python 3 or newer, Git, and a terminal. The harness runs with `python3 04-build/harness/run.py harbor` and the evals with `python3 04-build/evals/run_evals.py`. Read `04-build/LAB.md` first. The tools the harness calls are in `tools/marlow_adapter.py`, and `tools/PERMISSIONS.md` lists what each may do.
+Module 4 also needs Claude Code's command-line tool, Python 3 or newer, Git and a terminal. The readiness check at the top of the Module 4 Lab Guide checks them for you. The harness runs with `python3 04-build/harness/run.py harbor` and the evals with `python3 04-build/evals/run_evals.py`. Read `04-build/LAB.md` first. The tools the harness calls are in `tools/marlow_adapter.py`, and `tools/PERMISSIONS.md` lists what each may do.
 
 Personas live in `personas/`: Dana in Module 1, Priya in Module 2, and Elena where a lab says so. Each card lists the only files that persona may read.
 
