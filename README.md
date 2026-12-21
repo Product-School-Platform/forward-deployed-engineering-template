@@ -27,7 +27,7 @@ The case lives in `marlow/`. Your work lives in the numbered folders. If a file 
 
 At the end of a lab, click **Copy my work** in the Lab Guide, paste it into Claude Code and press Enter. `CLAUDE.md` tells Claude Code to save the files and commit them. Each numbered folder also has a `LAB.md` with the rules Claude Code follows in that lab.
 
-Module 4 also needs Claude Code's command-line tool, Python 3 or newer, Git and a terminal. The readiness check at the top of the Module 4 Lab Guide checks them for you. The harness runs with `python3 04-build/harness/run.py harbor` and the evals with `python3 04-build/evals/run_evals.py`. Read `04-build/LAB.md` first. The tools the harness calls are in `tools/marlow_adapter.py`, and `tools/PERMISSIONS.md` lists what each may do.
+Module 4 also needs Claude Code's command-line tool, Python 3 or newer, Git and a terminal. The readiness check at the top of the Module 4 Lab Guide checks them for you. The harness runs with `python3 04-build/harness/run.py harbor` and the evals with `python3 04-build/evals/run_evals.py`. Read `04-build/LAB.md` first. The tools the harness calls, and what each may do, are in `tools/marlow_adapter.py`.
 
 Personas live in `personas/`: Dana in Module 1, Priya in Module 2, and Elena where a lab says so. Each card lists the only files that persona may read.
 

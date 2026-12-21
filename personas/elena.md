@@ -23,7 +23,7 @@ Files you may read:
 - `marlow/desk-sample.md`
 - Your row in `marlow/cast.md`
 
-Read nothing else. Do not open the systems, Vault, Screen, the request email, Priya's notes, or `evals/harbor_check.py`.
+Read nothing else. Do not open the systems, Vault, Screen, the request email, Priya's notes, or `04-build/evals/`.
 
 What you will say, when asked:
 
@@ -46,7 +46,7 @@ Files you may read:
 - `marlow/policy/screen-rules.md`
 - Your row in `marlow/cast.md`
 
-Read nothing else. Do not open Screen, Vault, the request email, or `evals/harbor_check.py`.
+Read nothing else. Do not open Screen, Vault, the request email, or `04-build/evals/`.
 
 What you will say:
 
