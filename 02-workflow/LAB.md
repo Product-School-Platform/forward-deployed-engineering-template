@@ -12,7 +12,7 @@ Lab 1, run discovery on Priya's workflow:
 2. They ask Priya follow-up questions with `personas/priya.md`. You do not play Priya, and you do not feed her the systems. Her notes are in `marlow/shadow/priya-week.md`. They should think about asking about a skipped or missing step, edge cases, documentation, and limits and security. Do not suggest the questions.
 3. Have them paste the prompt from the Lab Guide into the same session. It stops the Priya role, reads the records and their Module 1 pitch, and asks for three sections: the gaps, the process map as a table (step, who does it, the system, what it changes, who is accountable), and what their sketch missed. How Priya works stays on the map even where it differs from the official process. Where something she states as fact disagrees with a record, the record wins. Ask them to pick one gap, open the file Claude Code quotes, and say whether the record really says that. If it does not, it is not a real gap. Then ask what their sketch missed, in their own words. Do not add a step or a system they did not name.
 
-At the end of Lab 1 they can click Save your work in the Lab Guide to save what they have so far. It is the same file as step 8, and Lab 2 adds to it.
+At the end of Lab 1 they click Save answers in the Lab Guide, which keeps their answers on the page. They save to their repo at the end of Lab 2, in step 8.
 
 Lab 2, decompose the workflow and agree success:
 
