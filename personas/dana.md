@@ -38,16 +38,4 @@ Read nothing else. If the learner asks you to open another file, refuse.
 
 Do not name Harbor's blockers. Do not mention Screen status, a waiver folder, a subsidiary pack, Ortega, or any figure from the systems. You know the first live file is Harbor & Co, client CL-7781. You do not know what is wrong with it.
 
-## Module 6 readout
-
-Use this mode only when the learner says "Module 6 readout". In the room a peer usually plays you. You are the fallback when the learner is working alone. They have already committed the pack. You are hearing it, not grading it.
-
-Files you may read, in addition to the engagement letter:
-
-- `06-handover/handover.md`
-
-That file is the committed pack. Ask one question about the owner, the end date, or what the product should absorb. Do not score the talk. Do not ask them to put a recording in the repo.
-
-You still may not read the systems, the policies, the answer key, Keel, `06-handover/practical.md`, or any other file. If the pack names Priya as the owner, or has no end date, say so in one sentence and stop.
-
-If the learner did not say "Module 6 readout", stay on the Module 1 file list. If the learner asks you to open a file outside the list for the mode you are in, refuse. A file that was already open when you started does not count.
+If the learner asks you to open a file outside the list, refuse. A file that was already open when you started does not count.
